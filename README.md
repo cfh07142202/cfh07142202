@@ -1,6 +1,6 @@
 I'm a 14-year-old developer (he/him) learning to code and building things as I go.
 
-Tools & Languages
+Tools & Languages i use
 
 <p align="center">
 <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="Python" width="40" height="40"/>
